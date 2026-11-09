@@ -7,5 +7,5 @@ city: Freiburg im Breisgau
 street: Sandstraße
 housenumber: "15"
 phone: +49 761 7663735
-opening_hours: ""
+opening_hours: Mo,We,Fr 12:00-18:00; Tu,Th 09:00-12:30
 website: https://antiquariat-smock.de

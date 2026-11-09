@@ -1,6 +1,6 @@
 ---
 title: Rudersberg
 url: /rudersberg/
-latitude: 48.885
-longitude: 9.531
+latitude: 48.887
+longitude: 9.532
 ---

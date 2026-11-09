@@ -7,5 +7,5 @@ city: Heidelberg
 street: Kurfürsten-Anlage
 housenumber: "4"
 phone: ""
-opening_hours: Mo-Fr 07:00-18:30; Sa 08:00-13:00
+opening_hours: Mo,Tu,Th,Fr 08:00-18:00; We 08:00-14:00; Sa 09:00-14:00
 website: ""
