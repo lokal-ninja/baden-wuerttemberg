@@ -1,6 +1,6 @@
 ---
 title: Endingen am Kaiserstuhl
 url: /endingen-am-kaiserstuhl/
-latitude: 48.137
-longitude: 7.658
+latitude: 48.142
+longitude: 7.702
 ---

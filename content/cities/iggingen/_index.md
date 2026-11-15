@@ -1,6 +1,6 @@
 ---
 title: Iggingen
 url: /iggingen/
-latitude: 48.842
-longitude: 9.864
+latitude: 48.843
+longitude: 9.865
 ---

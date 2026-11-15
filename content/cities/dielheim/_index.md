@@ -1,6 +1,6 @@
 ---
 title: Dielheim
 url: /dielheim/
-latitude: 49.28
-longitude: 8.783
+latitude: 49.285
+longitude: 8.735
 ---
