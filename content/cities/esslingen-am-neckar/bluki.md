@@ -1,5 +1,5 @@
 ---
 title: "bluki"
 url: /esslingen-am-neckar/bluki/
-shop: Blumen
+shop: Tabak
 ---

@@ -1,5 +1,5 @@
 ---
 title: "k kiosk"
 url: /riehen/k-kiosk/
-shop: Kiosk
+shop: Zeitungen
 ---

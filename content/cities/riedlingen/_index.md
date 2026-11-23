@@ -1,6 +1,6 @@
 ---
 title: Riedlingen
 url: /riedlingen/
-latitude: 48.155
-longitude: 9.503
+latitude: 48.149
+longitude: 9.485
 ---

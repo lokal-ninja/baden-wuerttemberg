@@ -1,5 +1,5 @@
 ---
 title: "Hofladen des Obsthof Rösch"
 url: /malsch/hofladen-des-obsthof-roesch/
-shop: Allgemein
+shop: Gemüse & Obst
 ---

@@ -7,5 +7,6 @@ city: Albstadt
 street: Obere Bachstraße
 housenumber: "29"
 phone: ""
-opening_hours: ""
+opening_hours: Mo-Tu,Th 09:30-12:30,14:00-18:30; Fr 09:30-18:30; Sa 09:00-14:00; We,Su,PH
+    off
 website: ""
