@@ -7,5 +7,6 @@ city: Bötzingen
 street: Bergstraße
 housenumber: "105"
 phone: ""
-opening_hours: ""
-website: ""
+opening_hours: closed; 2026 Jan 1 - 2027 Mar 31 Tu-Th 07:30-13:00; Fr 07:30-1300,15:00-18:30;
+    Sa 07:30-12:30
+website: https://metzgerei-kanzinger.de

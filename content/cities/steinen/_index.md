@@ -1,6 +1,6 @@
 ---
 title: Steinen
 url: /steinen/
-latitude: 47.642
-longitude: 7.748
+latitude: 47.641
+longitude: 7.747
 ---

@@ -1,6 +1,6 @@
 ---
 title: Sexau
 url: /sexau/
-latitude: 48.093
-longitude: 7.897
+latitude: 48.09
+longitude: 7.896
 ---

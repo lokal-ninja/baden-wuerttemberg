@@ -7,5 +7,5 @@ city: Stuttgart
 street: Wilhelmstraße
 housenumber: "11"
 phone: +49 711 96893785
-opening_hours: Mo-Su 06:00-23:00
-website: https://www.waschsalon-stuttgart.com/
+opening_hours: Mo-Sa 06:00-23:00; Su,PH off
+website: https://waschsalon-stuttgart.de/
