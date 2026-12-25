@@ -1,12 +1,11 @@
 id: 1705652587
 type: node
-latitude: 48.79966
-longitude: 9.06233
+latitude: 48.79968
+longitude: 9.06248
 postcode: "70839"
 city: Gerlingen
 street: Hauptstraße
 housenumber: 21/1
 phone: "+49715624560"
-opening_hours: Mo closed; Tu 09:00-13:00,14:30-18:30; We 09:00-13:00; Th-Fr 09:00-13:00,14:30-18:30;
-    Sa 09:00-13:00
+opening_hours: Mo-Fr 09:00-13:00,14:30-18:30; Su 09:00-13:00; Mo off
 website: https://www.onewelt.com

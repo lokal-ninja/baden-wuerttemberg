@@ -7,5 +7,6 @@ city: Bermatingen
 street: Heiligenbergstraße
 housenumber: "21"
 phone: +49 7544 3534
-opening_hours: Mo-Fr 07:30-12:00, 13:00-18:00; Sa 08:30-12:00
+opening_hours: Mar-Oct Mo-Fr 07:30-12:00,13:00-18:00; Nov-Feb Mo-Fr 07:30-12:00,13:00-17:00;
+    Sa 08:30-12:00
 website: https://www.wieser-landmaschinen.de/

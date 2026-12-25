@@ -1,5 +1,5 @@
 ---
-title: "Lassners Schulzeit"
+title: "Lassners-SchulZeit"
 url: /viernheim/lassners-schulzeit/
-shop: Leder
+shop: Taschen & Koffer
 ---
